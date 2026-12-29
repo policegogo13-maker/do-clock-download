@@ -5,6 +5,7 @@
 ## 받기
 
 - **주희 버전 (인터넷 되는 PC · 자동 업데이트)**: [DO_CLOCK_jadufool.zip](https://github.com/policegogo13-maker/do-clock-download/raw/main/jadufool/DO_CLOCK_jadufool.zip)
+- **사용 설명서 (PDF)**: [DO_CLOCK_사용설명서.pdf](jadufool/DO_CLOCK_사용설명서.pdf)
 
 ## 설치
 
